@@ -8,8 +8,9 @@ The Game Development Club at GDRHS is an innovative after-school program that te
 
 ### Organization
 [![Anahat Mudgal Github](https://img.shields.io/badge/Anahat_Mudgal-GitHub.com-darkgreen)](https://github.com/AnahatM)
-[![Anahat Mudgal Website](https://img.shields.io/badge/Anahat's_Website-AnahatMudgal.com-blue)](https://AnahatMudgal.com/gamedev-club)
+[![Anahat Mudgal Website Club Page](https://img.shields.io/badge/Club_Portfolio_Webpage-AnahatMudgal.com-blue)](https://AnahatMudgal.com/gamedev-club)
 [![Club Website](https://img.shields.io/badge/Club_Website-Google_Sites-orange)](https://sites.google.com/view/gamedevelopmentclub/home)
+[![Anahat Mudgal Website](https://img.shields.io/badge/Anahat's_Website-AnahatMudgal.com-lightcoral)](https://AnahatMudgal.com)
 
 ## 🎮 About
 
